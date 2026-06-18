@@ -1,0 +1,19 @@
+cancer	BRCA
+model	LE_MTGCL
+mtf_type	None
+device	cuda:0
+seed	12345
+epochs	150
+lr	0.001
+decay	0
+hidden_dims	[300, 100]
+dropout	0.5
+dropout_edge	0.5
+pe1	0.1
+pe2	0.3
+pf1	0.1
+pf2	0.5
+tau	0.5
+λ	0.7
+cv_runs	3
+num	1
